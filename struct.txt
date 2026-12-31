@@ -1,0 +1,10 @@
+house-price-prediction/
+nnn dataset/housing.csv
+nnn notebooks/housing_analysis.ipynb
+nnn models/house_price_model.pkl
+nnn app.py
+nnn train_model.py
+nnn predict.py
+nnn requirements.txt
+nnn README.md
+nnn .gitignore
